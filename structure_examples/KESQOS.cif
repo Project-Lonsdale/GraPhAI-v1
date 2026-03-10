@@ -1,0 +1,43 @@
+data_KESQOS
+
+_cell_length_a	11.75
+_cell_length_b	7.64
+_cell_length_c	10.11
+_cell_angle_alpha	90.0
+_cell_angle_beta	104.8
+_cell_angle_gamma	90.0
+
+loop_
+	_symmetry_equiv_pos_as_xyz
+	x,y,z
+	-x,y+0.5,-z+0.5
+	-x,-y,-z
+	x,-y+0.5,z+0.5
+
+loop_
+	_atom_site_label
+	_atom_site_type_symbol
+	_atom_site_fract_x
+	_atom_site_fract_y
+	_atom_site_fract_z
+	_atom_site_U_iso_or_equiv
+Bi1 Bi 0.5361 0.9729 0.7056 0.044
+O1 O 0.132 0.476 0.728 0.13
+H1 H 0.102407 0.402858 0.769207 0.195
+O2 O 0.076 0.271 0.57 0.129
+O3 O 0.404 0.376 0.2955 0.055
+O4 O 0.467 0.7247 0.3407 0.055
+O5 O 0.39 0.921 0.5308 0.056
+C1 C 0.146 0.407 0.612 0.117
+C2 C 0.217 0.485 0.541 0.057
+C3 C 0.272 0.385 0.453 0.055
+H3 H 0.252115 0.267524 0.437096 0.067
+C4 C 0.358 0.463 0.387 0.053
+C5 C 0.38 0.653 0.398 0.054
+C6 C 0.346 0.75 0.508 0.054
+C7 C 0.256 0.672 0.566 0.055
+H7 H 0.221689 0.741605 0.620551 0.066
+
+#END
+
+

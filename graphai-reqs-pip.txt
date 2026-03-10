@@ -1,0 +1,9 @@
+einops==0.8.0
+fortranformat==2.0.3
+lightning==2.4.0
+lmdb==1.7.3
+numpy==1.26.4
+pyyaml==6.0.1
+torch==2.7.1
+torch-geometric==2.6.1
+tqdm==4.66.5

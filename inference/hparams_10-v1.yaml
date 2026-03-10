@@ -1,0 +1,12 @@
+D_MLP: 1024
+Dc_MLP: 2048
+Dt_MLP: 512
+N_GNN: 9
+N_MLP: 8
+N_cycles: 3
+SG: P-1
+batch_size: 1
+lr: 0.004
+max_index: 10
+w_GNN: 256
+weight_decay: 1.0e-06

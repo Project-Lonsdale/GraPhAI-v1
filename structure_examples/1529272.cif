@@ -1,0 +1,93 @@
+data_str
+
+_cell_length_a	6.092385
+_cell_length_b	6.092385
+_cell_length_c	6.092385
+_cell_angle_alpha	90.0
+_cell_angle_beta	90.0
+_cell_angle_gamma	90.0
+
+loop_
+	_symmetry_equiv_pos_as_xyz
+	x,y,z
+	-x,-y,-z
+	-x,-y,z
+	-x,-z,-y
+	-x,-z,y
+	-x,z,-y
+	-x,z,y
+	-x,y,-z
+	-x,y,z
+	-y,-x,-z
+	-y,-x,z
+	-y,-z,-x
+	-y,-z,x
+	-y,z,-x
+	-y,z,x
+	-y,x,-z
+	-y,x,z
+	-z,-x,-y
+	-z,-x,y
+	-z,-y,-x
+	-z,-y,x
+	-z,y,-x
+	-z,y,x
+	-z,x,-y
+	-z,x,y
+	z,-x,-y
+	z,-x,y
+	z,-y,-x
+	z,-y,x
+	z,y,-x
+	z,y,x
+	z,x,-y
+	z,x,y
+	y,-x,-z
+	y,-x,z
+	y,-z,-x
+	y,-z,x
+	y,z,-x
+	y,z,x
+	y,x,-z
+	y,x,z
+	x,-y,-z
+	x,-y,z
+	x,-z,-y
+	x,-z,y
+	x,z,-y
+	x,z,y
+	x,y,-z
+
+loop_
+	_atom_site_label
+	_atom_site_type_symbol
+	_atom_site_fract_x
+	_atom_site_fract_y
+	_atom_site_fract_z
+	_atom_site_site_symmetry_multiplicity
+	_atom_site_occupancy
+	_atom_site_adp_type
+	_atom_site_U_iso_or_equiv
+N1 N 0.5 0.5 0.0 3.0 1.0 Uani 0.06332573977646111
+Sn2 Sn 0.0 0.0 0.0 1.0 1.0 Uani 0.040655124936488034
+F3 F 0.5 0.5 0.5 1.0 1.0 Uani 0.06332573977646111
+F4 F 0.2897 0.0 0.0 6.0 0.214 Uani 0.07599088773175333
+F5 F 0.0934 0.2164 0.2164 24.0 0.1892 Uani 0.07599088773175333
+
+loop_
+	_atom_site_aniso_label
+	_atom_site_aniso_U_11
+	_atom_site_aniso_U_12
+	_atom_site_aniso_U_13
+	_atom_site_aniso_U_22
+	_atom_site_aniso_U_23
+	_atom_site_aniso_U_33
+N1 0.06332573977646111 -1.018355564420558e-17 -1.018355564420558e-17 0.06332573977646111 -1.018355564420558e-17 0.06332573977646111
+Sn2 0.040655124936488034 -6.537842723579984e-18 -6.537842723579984e-18 0.040655124936488034 -6.537842723579984e-18 0.040655124936488034
+F3 0.06332573977646111 -1.018355564420558e-17 -1.018355564420558e-17 0.06332573977646111 -1.018355564420558e-17 0.06332573977646111
+F4 0.07599088773175333 -1.2220266773046696e-17 -1.2220266773046696e-17 0.07599088773175333 -1.2220266773046696e-17 0.07599088773175333
+F5 0.07599088773175333 -1.2220266773046696e-17 -1.2220266773046696e-17 0.07599088773175333 -1.2220266773046696e-17 0.07599088773175333
+
+#END
+
+
