@@ -330,7 +330,7 @@ class Structure:
                              [0.,  0.5, 0.5],
                              [0.,  0.,  0. ]])
                 self.symmetry = SymmetryTorch(torch.from_numpy(self.symm_R).to(dtype=torch.float32), torch.from_numpy(self.symm_t))
-                self.log.append('Transformed the structure from ' + sg_string + ' to P21/c.')
+                self.log.append('Transformed structure from ' + sg_string + ' to P21/c.')
     
     def saveCIF(self, path):
         def symm_Rt_to_str_entries(str_format, separator, symm_R, symm_t):
