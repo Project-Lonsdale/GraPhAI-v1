@@ -28,7 +28,8 @@ def phase_structure(model_name, structure, resol):
     s = 1/(2*resol) # sin(theta)/lambda = 1/(2*d)
     print(f"Commencing phasing with model GraPhAI-{model_name}.")
     # cycle permutations
-    print("Trying axis permutations. If best r is satisfactory, press Ctrl-C to terminate. Best phases will be saved.")
+    print("5 different initial phase sequences and 12 axis permutations will be tried. After each axis permutation the best r value will be displayed.")
+    print("If best r is satisfactory, press Ctrl-C to terminate. Best phases will be saved.")
     res_list = []
     r_arr = np.zeros(12)
     try:
@@ -64,7 +65,8 @@ def phase_hkl_with_structure(model_name, structure, H, Fabs):
     print(f"Commencing phasing with model GraPhAI-{model_name}.")
     
     # cycle permutations
-    print("Trying axis permutations. If best r is satisfactory, press Ctrl-C to terminate. Best phases will be saved.")
+    print("5 different initial phase sequences and 12 axis permutations will be tried. After each axis permutation the best r value will be displayed.")
+    print("If best r is satisfactory, press Ctrl-C to terminate. Best phases will be saved.")
     res_list = []
     r_arr = np.zeros(12)
     
@@ -219,6 +221,7 @@ def report_results(res, name, cellparam):
     if res.r is not None:
         print(f"Correlation r = {res.r:.3f}")
     if res.best_t is not None:
+        print(f"Origin shifted by vector {res.best_t} to align the solution with the given structure model.")
         res.shift_origin_F_to_best()
     res.write_F_file(name + '.F')
     print(f"Phases saved as {name}.F")

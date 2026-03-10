@@ -21,7 +21,7 @@ Additional options can be passed on the command line, e.g. `--log_path [path]` e
 
 ## Inference
 
-Various workflows for inference with all trained models are implemented in the wrapper script `GraPhAI.py`. These require the model weights, which must be downloaded from the Releases page of this GitHub repository or from Zenodo and placed in the `inference` directory.
+Various workflows for inference with all trained models are implemented in the wrapper script `GraPhAI.py`. These require the model weights, which must be downloaded from the [Releases page](https://github.com/Project-Lonsdale/GraPhAI-v1/releases/tag/v1) of this GitHub repository or from [Zenodo](https://doi.org/10.5281/zenodo.18835284) and placed in the `inference` directory.
 
 ### Testing with a known structure and simulated diffraction data
 
@@ -29,7 +29,7 @@ Various workflows for inference with all trained models are implemented in the w
 python GraPhAI.py cif [input.cif] -m [model] -r [resolution]
 ```
 
-where `[model]` is one of `10-v1`, `20-v1-A` or `20-v1-B` and `[resolution]` is the *d*<sub>min</sub> (in angstrom) to which the diffraction data will be calculated. The script will output *r* -- the correlation coefficient between the true and phased electron density maps -- and an .F file containing the phased reflections. The .F file contains one reflection per line in the format `h k l F`, where F is the signed structure factor, normalized to 1 for the strongest given reflection. An electron density map in XPLOR format can also be generated.
+where `[model]` is one of `10-v1`, `20-v1-A` or `20-v1-B` and `[resolution]` is the *d*<sub>min</sub> (in angstrom) to which the diffraction data will be calculated. The script will output *r* – the correlation coefficient between the true and phased electron density maps – and an .F file containing the phased reflections. The .F file contains one reflection per line in the format `h k l F`, where F is the signed structure factor, normalized to 1 for the strongest given reflection. After phasing the user is also given the option to generate an electron density map in XPLOR format.
 
 Note that space group transformations and unit cell axis permutations may be applied to the input structure. The transformed structure is also saved as a .cif file. The phased structure factors and density map correspond to the transformed structure.
 
