@@ -1,6 +1,6 @@
 # GraPhAI-v1
 
-This code is accompanying the paper "GraPhAI: Neural networks for solving centrosymmetric crystal structures".
+This code is accompanying the paper "GraPhAI: Neural networks for solving centrosymmetric crystal structures" (Melgalvis, D. M.; Rekis, T. *J. Am. Chem. Soc.* **2026**, [10.1021/jacs.6c05607](https://doi.org/10.1021/jacs.6c05607)).
 
 ## Software requirements
 
