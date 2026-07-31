@@ -102,3 +102,7 @@ python GraPhAI.py hkl_cif structure_examples/YEXYIN_exp_ED.hkl structure_example
 ```
 
 The script should output *r* around 0.87, files YEXYIN_transformed.cif, YEXYIN_exp_ED.F and YEXYIN_exp_ED.xplor.
+
+##Acknowledgements
+
+This work was funded by the Latvian Fundamental and Applied Research Projects (FLPP) program, with funding from the Ministry of Education and Science and administered by the Latvian Council of Science, project No. lzp-2024/1-0220. Additional funding was provided by the University of Latvia internal student grant scheme and University of Latvia Foundation through donations from MikroTik Ltd and Juris Kalnavarns (project Nos. 2324 and 2343). We acknowledge EuroHPC Joint Undertaking for awarding us access to high-performance GPU resources at LUMI at CSC, Finland (proposal No. EHPC-DEV-2025D03-060).
